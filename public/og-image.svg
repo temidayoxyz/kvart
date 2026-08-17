@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#EFEAE0"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#17332A"/>
+
+  <rect x="120" y="140" width="240" height="320" fill="none" stroke="#17332A" stroke-width="3"/>
+  <line x1="120" y1="220" x2="360" y2="220" stroke="#17332A" stroke-width="1.5"/>
+  <line x1="120" y1="290" x2="360" y2="290" stroke="#17332A" stroke-width="1.5"/>
+  <line x1="120" y1="360" x2="360" y2="360" stroke="#17332A" stroke-width="1.5"/>
+  <rect x="120" y="140" width="60" height="320" fill="#17332A"/>
+
+  <text x="430" y="280" font-family="Georgia, serif" font-size="110" fill="#1F211C">Kvart</text>
+  <text x="434" y="350" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#A3542C" letter-spacing="8">INDEPENDENT PUBLISHING — COPENHAGEN</text>
+
+  <text x="430" y="460" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#4E5247">Twelve books a year about the Nordic landscape.</text>
+  <text x="430" y="505" font-family="'Courier New', monospace" font-size="14" fill="#8D8F80" letter-spacing="3">EST. 2009 · FSC PAPER · GRIFFENFELDSGADE 14</text>
+</svg>
