@@ -4,7 +4,7 @@
   --surface: #F7F3EB;
   --ink: #1F211C;
   --ink-soft: #4E5247;
-  --ink-mute: #8D8F80;
+  --ink-mute: #616357;
   --pine: #17332A;
   --pine-deep: #10241E;
   --pine-panel: #1E4235;
@@ -53,6 +53,13 @@ ul { list-style: none; }
 :focus-visible {
   outline: 2px solid var(--rust);
   outline-offset: 3px;
+}
+
+.hero :focus-visible,
+.section-pine :focus-visible,
+.section-imgband :focus-visible,
+.site-footer :focus-visible {
+  outline-color: #D9A97E;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -715,7 +722,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #5C7A6E;
+  color: #8FA89E;
 }
 
 .gh-link {

@@ -9,7 +9,7 @@ Kvart is a fictional publishing house making twelve books a year about the Nordi
 ## Design Direction
 
 - **Visual style**: Paper catalogue — warm neutral, deep pine green, rust accent
-- **Typography**: Fraunces (soft serif) + Karla (grotesque body)
+- **Typography**: PT Serif (serif) + Karla (grotesque body)
 - **Palette**: Paper `#EFEAE0`, Pine `#17332A`, Rust `#A3542C`
 - **Imagery**: Photography-led — books, winter forests (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover zooms
